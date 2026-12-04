@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Политика конфиденциальности игры «Дурак»: локальные данные, сетевой режим, колоды .cardpack и правила игры.">
+  <meta name="theme-color" content="#365039">
+  <title>Дурак — политика конфиденциальности</title>
+  <link rel="icon" type="image/png" href="images/durak/logo.png">
+  <link rel="stylesheet" href="assets/durak.css">
+</head>
+<body>
+  <a class="skip-link" href="#content" id="skip-link">К содержанию</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/durak/logo.png" alt="Дурак">
+        <span id="brand-name">Дурак</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn" type="button" data-lang="ru" aria-pressed="true">Русский</button>
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">English</button>
+        <button class="lang-btn" type="button" data-lang="cn" aria-pressed="false">中文</button>
+        <button class="lang-btn" type="button" data-lang="es" aria-pressed="false">Español</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <h1 class="sr-only">Дурак — приватность и правила</h1>
+      <p class="hero-names">Дурак · Durak · 杜拉克 · Durak</p>
+      <p class="hero-tagline" id="hero-tagline">Политика конфиденциальности, правила и сетевой режим.</p>
+    </section>
+
+    <!-- ================= RUSSIAN ================= -->
+    <article class="lang-content" data-lang="ru" id="ru"
+      data-title="Дурак — политика конфиденциальности"
+      data-meta="Политика конфиденциальности «Дурака»: локальные данные, сетевой режим, колоды .cardpack и правила игры.">
+      <nav class="toc" aria-label="Содержание">
+        <a href="#ru-privacy">Конфиденциальность</a>
+        <a href="#ru-rules">Правила игры</a>
+        <a href="#ru-network">Сетевая игра</a>
+        <a href="#ru-packs">Колоды</a>
+      </nav>
+
+      <section class="card" id="ru-privacy">
+        <p class="eyebrow">Дурак</p>
+        <h2>Политика конфиденциальности</h2>
+        <p class="updated">Дата обновления: 4 декабря 2026 года</p>
+        <p class="lead">«Дурак» — карточная игра для Android. Приложение не требует учётной записи, не содержит рекламы и аналитики. Все игровые данные по умолчанию остаются на устройстве.</p>
+        <p>Ниже описано, какие данные обрабатываются, как работают сетевой режим и колоды, как удалить сохранённые сведения.</p>
+
+        <h3>1. Какие данные мы собираем</h3>
+        <p>Приложение не собирает персональные данные, контакты, геолокацию, рекламные идентификаторы и статистику использования. Нет регистрации и серверов разработчика, куда отправлялись бы игровые данные.</p>
+
+        <h3>2. Что хранится на устройстве</h3>
+        <p>В локальном хранилище приложения сохраняются настройки (язык, звук, реплики, число игроков, правила, дизайн карт), сохранённая партия, статистика и выбранная колода. Установленные файлы колод <code>.cardpack</code> хранятся в приватном каталоге приложения.</p>
+        <p>Удалить данные можно очисткой данных приложения в настройках Android или удалением приложения.</p>
+
+        <h3>3. Разрешения</h3>
+        <p>Разрешение INTERNET используется для локальной сети (хост открывает TCP-порт 10000, клиент ищет серверы в своей подсети) и для загрузки колод по HTTPS-ссылке. Импорт файла колоды идёт через системный выбор файлов (Storage Access Framework), без широкого доступа к хранилищу. Приложение не запрашивает геолокацию, камеру, микрофон и доступ к контактам.</p>
+
+        <h3>4. Колоды .cardpack</h3>
+        <p>Колоду можно импортировать из файла или по ссылке. Архив проверяется до установки, имя, автор, лицензия и предпросмотр показываются до подтверждения. Колода устанавливается в приватное хранилище приложения; разработчик не получает ни файл, ни сведения об установке.</p>
+        <p>Встроенная колода Octopus защищена от удаления. Установленные колоды можно удалить в коллекции. Ответственность за права на изображения и лицензии импортированных колод лежит на пользователе.</p>
+
+        <h3>5. Сетевая игра</h3>
+        <p>В сетевом режиме устройства обмениваются данными напрямую в одной локальной сети. Центрального сервера и облака нет. Передаются псевдоним игрока, проекция состояния партии (своя рука и открытые данные; чужие руки скрыты) и игровые действия.</p>
+        <p>Трафик идёт по HTTP без шифрования, поэтому используйте доверенную сеть Wi-Fi. Разработчик эти данные не получает.</p>
+
+        <h3>6. Третьи лица</h3>
+        <p>Приложение не продаёт и не передаёт данные третьим лицам, не использует рекламные и аналитические SDK. Для локального HTTP-сервера используется открытая библиотека NanoHTTPD, для отрисовки SVG — AndroidSVG.</p>
+
+        <h3>7. Безопасность</h3>
+        <p>Локальные данные защищаются механизмами Android. Сетевые данные существуют только во время игровой сессии. Архивы колод проверяются на безопасные пути, размеры и допустимые типы файлов.</p>
+
+        <h3>8. Дети</h3>
+        <p>Приложение не адресовано детям и не собирает их данные целенаправленно.</p>
+
+        <h3>9. Изменения и контакты</h3>
+        <p>Политика может обновляться при изменении функций приложения. Актуальная версия публикуется по этому адресу; дата обновления указана в начале раздела.</p>
+        <p class="contact"><a href="mailto:sinyawskiy@gmail.com">sinyawskiy@gmail.com</a></p>
+      </section>
+
+      <section class="card" id="ru-rules">
+        <p class="eyebrow">Правила</p>
+        <h2>Как играть в «Дурака»</h2>
+        <p class="lead">Цель — избавиться от всех карт. Игрок, у которого в конце останутся карты, становится дураком.</p>
+
+        <h3>Колода и раздача</h3>
+        <p>Играют 2–4 человека колодой из 36 карт (6–A) или 52 карт (2–A). Каждому раздают по 6 карт (настраивается 4–8). Козырь — нижняя карта колоды; в японском варианте козырная масть задаётся заранее.</p>
+
+        <h3>Атака и защита</h3>
+        <p>Атакующий кладёт карту. Защитник отбивает её старшей картой той же масти или козырем. Остальные могут подкидывать карты того же достоинства, что уже на столе. Число карт в бою ограничено лимитом подкидывания.</p>
+        <p>Если защитник не может или не хочет отбиваться, он берёт все карты со стола. Отбитые карты уходят в отбой. После боя игроки добирают карты до руки из колоды.</p>
+
+        <h3>Варианты</h3>
+        <p><strong>Подкидной:</strong> остальные игроки подкидывают карты, пока не исчерпан лимит. <strong>Простой:</strong> за бой можно подкинуть только одну карту. <strong>Переводной:</strong> защитник может перевести атаку, добавив карту того же достоинства следующему игроку. <strong>Японский:</strong> фиксированный козырь и особая масть, которую нельзя бить козырем — только старшей картой этой масти.</p>
+        <p>Первый ход выбирается настройкой: младший козырь, случайный игрок или человек.</p>
+
+        <h3>Конец партии</h3>
+        <p>Когда колода закончилась и у одного игрока остались карты, он проигрывает. Остальные выходят из игры по мере избавления от карт.</p>
+      </section>
+
+      <section class="card" id="ru-network">
+        <p class="eyebrow">Сеть</p>
+        <h2>Сетевая игра</h2>
+        <p class="lead">Режим LAN работает в локальной сети Wi-Fi без интернета, аккаунтов и центрального сервера.</p>
+
+        <h3>Роли</h3>
+        <p>Хост создаёт игру на порту 10000 и ведёт партию. Раздача, ИИ и проверка действий выполняются на хосте; клиенты подключаются к нему и видят своё состояние.</p>
+
+        <h3>Состав и подключение</h3>
+        <p>Хост выбирает 2–4 игрока и число живых клиентов; остальные места занимает ИИ. Клиенты находят сервер сканированием подсети, затем задают псевдоним. После подключения всех участников партия начинается автоматически.</p>
+
+        <h3>Данные в сети</h3>
+        <p>Клиент получает только своё состояние: собственную руку и открытые данные, без чужих рук. На сервер уходят только действия игрока. Обмен идёт короткими HTTP-запросами примерно каждые 0,7 секунды.</p>
+
+        <h3>Отключения</h3>
+        <p>Если игрок отключается, партия ставится на паузу. Хост выбирает «Ждать» или «Завершить игру». При потере сервера партия завершается у клиента.</p>
+
+        <h3>Сохранения и приватность</h3>
+        <p>Сетевые партии не сохраняются; локальные сохранения остаются на устройстве. Псевдонимы и игровое состояние видны участникам сессии в пределах локальной сети. Трафик не шифруется — используйте доверенную сеть. Разработчик данные не получает.</p>
+      </section>
+
+      <section class="card" id="ru-packs">
+        <p class="eyebrow">Колоды</p>
+        <h2>Колоды и импорт</h2>
+        <p class="lead">Встроенная колода Octopus входит в приложение. Дополнительные колоды можно добавить из файла <code>.cardpack</code> или по ссылке.</p>
+        <p>Коллекция открывается из «Настройки игры → Настройка колоды». Перед установкой показываются название, автор, лицензия и предпросмотр (рубашка). После установки колоду можно выбрать для партии; встроенную удалить нельзя, установленные — можно.</p>
+        <p>Колоды хранятся локально, никуда не загружаются. Если лицензия колоды неизвестна, приложение показывает «Unknown»; проверяйте права на изображения перед распространением.</p>
+      </section>
+    </article>
+
+    <!-- ================= ENGLISH ================= -->
+    <article class="lang-content" data-lang="en" id="en" hidden
+      data-title="Durak — Privacy Policy"
+      data-meta="Durak privacy policy: local data, LAN mode, .cardpack decks, and game rules.">
+      <nav class="toc" aria-label="Contents">
+        <a href="#en-privacy">Privacy</a>
+        <a href="#en-rules">Rules</a>
+        <a href="#en-network">Network game</a>
+        <a href="#en-packs">Decks</a>
+      </nav>
+
+      <section class="card" id="en-privacy">
+        <p class="eyebrow">Durak</p>
+        <h2>Privacy Policy</h2>
+        <p class="updated">Last updated: December 4, 2026</p>
+        <p class="lead">Durak is a card game for Android. It requires no account and contains no advertising or analytics. By default, all game data stays on your device.</p>
+        <p>This page explains what is processed, how LAN mode and decks work, and how to delete stored data.</p>
+
+        <h3>1. Data we collect</h3>
+        <p>The app does not collect personal data, contacts, location, advertising identifiers, or usage statistics. There is no registration and no developer server receiving game data.</p>
+
+        <h3>2. Data stored on the device</h3>
+        <p>Local app storage keeps settings (language, sound, speech, player count, rules, card design), a saved game, statistics, and the selected deck. Installed <code>.cardpack</code> files are stored in the app's private directory.</p>
+        <p>You can delete this data by clearing the app's data in Android settings or uninstalling the app.</p>
+
+        <h3>3. Permissions</h3>
+        <p>The INTERNET permission is used for the local network (the host opens TCP port 10000; clients scan their subnet) and for downloading decks from HTTPS links. Deck files are imported through the system file picker (Storage Access Framework), without broad storage access. The app does not request location, camera, microphone, or contacts.</p>
+
+        <h3>4. .cardpack decks</h3>
+        <p>A deck can be imported from a file or a link. The archive is validated before installation, and the name, author, license, and preview are shown for confirmation. The deck is installed in private app storage; the developer receives neither the file nor installation details.</p>
+        <p>The built-in Octopus deck cannot be deleted. Installed decks can be removed from the collection. You are responsible for the image rights and licenses of imported decks.</p>
+
+        <h3>5. Network game</h3>
+        <p>In LAN mode, devices exchange data directly on the same local network. There is no central server or cloud. The app transmits the player's alias, a redacted projection of the game state (own hand and public data; other hands are hidden), and game actions.</p>
+        <p>Traffic uses unencrypted HTTP, so use a trusted Wi-Fi network. The developer does not receive this data.</p>
+
+        <h3>6. Third parties</h3>
+        <p>The app does not sell or share data with third parties and uses no advertising or analytics SDKs. The local HTTP server uses the open-source NanoHTTPD library; SVG rendering uses AndroidSVG.</p>
+
+        <h3>7. Security</h3>
+        <p>Local data is protected by Android's mechanisms. Network data exists only during a game session. Deck archives are checked for safe paths, sizes, and allowed file types.</p>
+
+        <h3>8. Children</h3>
+        <p>The app is not directed at children and does not knowingly collect their data.</p>
+
+        <h3>9. Changes and contact</h3>
+        <p>This policy may be updated when app features change. The current version is published at this address; the update date appears at the top of this section.</p>
+        <p class="contact"><a href="mailto:sinyawskiy@gmail.com">sinyawskiy@gmail.com</a></p>
+      </section>
+
+      <section class="card" id="en-rules">
+        <p class="eyebrow">Rules</p>
+        <h2>How to play Durak</h2>
+        <p class="lead">The goal is to get rid of all your cards. The last player holding cards becomes the durak.</p>
+
+        <h3>Deck and deal</h3>
+        <p>Two to four players use a 36-card deck (6–A) or a 52-card deck (2–A). Each player receives 6 cards (configurable 4–8). The bottom card sets the trump suit; in the Japanese variant the trump suit is fixed in advance.</p>
+
+        <h3>Attack and defense</h3>
+        <p>The attacker plays a card. The defender beats it with a higher card of the same suit or a trump. Other players may throw in cards of a rank already on the table. The number of cards in a bout is limited by the throw-in limit.</p>
+        <p>If the defender cannot or does not want to beat the cards, they take everything on the table. Beaten cards go to the discard pile. After the bout, players refill their hands from the deck.</p>
+
+        <h3>Variants</h3>
+        <p><strong>Throw-in:</strong> other players add cards until the limit is reached. <strong>Simple:</strong> only one card may be thrown in per bout. <strong>Translation:</strong> the defender may transfer the attack by adding a card of the same rank to the next player. <strong>Japanese:</strong> a fixed trump and a special suit that cannot be beaten by trump — only by a higher card of that suit.</p>
+        <p>The first move is configurable: lowest trump, a random player, or the human player.</p>
+
+        <h3>End of the game</h3>
+        <p>When the deck is empty and one player still has cards, that player loses. Others leave the game as they run out of cards.</p>
+      </section>
+
+      <section class="card" id="en-network">
+        <p class="eyebrow">Network</p>
+        <h2>Network game</h2>
+        <p class="lead">LAN mode works on a local Wi-Fi network without internet, accounts, or a central server.</p>
+
+        <h3>Roles</h3>
+        <p>The host creates a game on port 10000 and runs it. Dealing, AI, and action validation happen on the host; clients connect and see their own state.</p>
+
+        <h3>Setup and joining</h3>
+        <p>The host chooses 2–4 players and the number of live clients; AI fills the remaining seats. Clients find the server by scanning the subnet, then enter an alias. The game starts automatically when everyone has joined.</p>
+
+        <h3>Data on the network</h3>
+        <p>A client receives only its own state: its hand and public data, never other hands. Only the player's actions are sent to the server. Data is exchanged with short HTTP requests about every 0.7 seconds.</p>
+
+        <h3>Disconnects</h3>
+        <p>If a player disconnects, the game pauses. The host chooses “Wait” or “End game”. If the server is lost, the client's game ends.</p>
+
+        <h3>Saves and privacy</h3>
+        <p>Network games are not saved; local saves remain on the device. Aliases and game state are visible only to session participants on the local network. Traffic is unencrypted — use a trusted network. The developer receives no data.</p>
+      </section>
+
+      <section class="card" id="en-packs">
+        <p class="eyebrow">Decks</p>
+        <h2>Decks and import</h2>
+        <p class="lead">The built-in Octopus deck ships with the app. Additional decks can be added from a <code>.cardpack</code> file or a link.</p>
+        <p>Open the collection from “Game settings → Deck settings”. Before installation you see the name, author, license, and a preview (the card back). After installation, the deck can be selected for a game; the built-in deck cannot be deleted, installed ones can.</p>
+        <p>Decks are stored locally and never uploaded. If a deck's license is unknown, the app shows “Unknown”; verify image rights before distributing it.</p>
+      </section>
+    </article>
+
+    <!-- ================= CHINESE ================= -->
+    <article class="lang-content" data-lang="cn" id="cn" hidden
+      data-title="杜拉克 — 隐私政策"
+      data-meta="杜拉克隐私政策：本地数据、局域网模式、.cardpack 卡组和游戏规则。">
+      <nav class="toc" aria-label="目录">
+        <a href="#cn-privacy">隐私</a>
+        <a href="#cn-rules">规则</a>
+        <a href="#cn-network">网络游戏</a>
+        <a href="#cn-packs">卡组</a>
+      </nav>
+
+      <section class="card" id="cn-privacy">
+        <p class="eyebrow">杜拉克</p>
+        <h2>隐私政策</h2>
+        <p class="updated">最后更新：2026 年 12 月 4 日</p>
+        <p class="lead">杜拉克是 Android 纸牌游戏。无需账号，不含广告和分析。默认情况下，所有游戏数据都保留在设备上。</p>
+        <p>本页说明处理哪些数据、局域网和卡组如何工作，以及如何删除已保存的数据。</p>
+
+        <h3>1. 我们收集哪些数据</h3>
+        <p>应用不收集个人数据、联系人、位置、广告标识符或使用统计。没有注册，也没有接收游戏数据的开发者服务器。</p>
+
+        <h3>2. 设备上保存的内容</h3>
+        <p>本地存储保存设置（语言、声音、台词、玩家数、规则、牌面样式）、存档、统计和所选卡组。已安装的 <code>.cardpack</code> 文件保存在应用的私有目录中。</p>
+        <p>可在 Android 设置中清除应用数据或卸载应用来删除这些数据。</p>
+
+        <h3>3. 权限</h3>
+        <p>INTERNET 权限用于局域网（主机打开 TCP 10000 端口，客户端扫描子网）以及从 HTTPS 链接下载卡组。导入卡组文件使用系统文件选择器（Storage Access Framework），不需要广泛的存储权限。应用不请求位置、相机、麦克风或联系人。</p>
+
+        <h3>4. .cardpack 卡组</h3>
+        <p>可从文件或链接导入卡组。安装前会验证压缩包，并显示名称、作者、许可证和预览以供确认。卡组安装到应用私有存储；开发者不会收到文件或安装信息。</p>
+        <p>内置 Octopus 卡组不可删除；已安装的卡组可在收藏中删除。导入卡组的图片权利和许可证由用户负责。</p>
+
+        <h3>5. 网络游戏</h3>
+        <p>局域网模式下，设备在同一本地网络中直接交换数据，没有中央服务器或云端。传输内容包括玩家昵称、经过裁剪的对局状态（自己的手牌和公开信息，其他手牌隐藏）以及游戏操作。</p>
+        <p>流量使用未加密的 HTTP，请使用可信的 Wi-Fi 网络。开发者不会收到这些数据。</p>
+
+        <h3>6. 第三方</h3>
+        <p>应用不向第三方出售或共享数据，不使用广告或分析 SDK。本地 HTTP 服务器使用开源库 NanoHTTPD，SVG 渲染使用 AndroidSVG。</p>
+
+        <h3>7. 安全</h3>
+        <p>本地数据由 Android 机制保护。网络数据仅在游戏会话期间存在。卡组压缩包会检查安全路径、大小和允许的文件类型。</p>
+
+        <h3>8. 儿童</h3>
+        <p>本应用并非面向儿童，也不会刻意收集儿童数据。</p>
+
+        <h3>9. 变更与联系</h3>
+        <p>应用功能变化时本政策可能更新。最新版本发布在此地址；更新日期显示在本节开头。</p>
+        <p class="contact"><a href="mailto:sinyawskiy@gmail.com">sinyawskiy@gmail.com</a></p>
+      </section>
+
+      <section class="card" id="cn-rules">
+        <p class="eyebrow">规则</p>
+        <h2>杜拉克玩法</h2>
+        <p class="lead">目标是出完所有手牌。最后仍持有手牌的玩家成为“杜拉克”。</p>
+
+        <h3>牌组与发牌</h3>
+        <p>2–4 名玩家使用 36 张牌组（6–A）或 52 张牌组（2–A）。每人发 6 张牌（可设置 4–8 张）。牌组底牌决定主牌花色；日本玩法中主牌花色预先固定。</p>
+
+        <h3>进攻与防守</h3>
+        <p>攻击者出牌，防守者用同花色更大的牌或主牌压住。其他玩家可以补上与桌面同点数的牌，补牌数量受上限限制。</p>
+        <p>若防守者无法或不愿压住，则收走桌上所有牌。被压住的牌进入弃牌堆。每轮结束后，玩家从牌组补牌至手牌上限。</p>
+
+        <h3>玩法变体</h3>
+        <p><strong>跟牌：</strong>其他玩家持续补牌直到达到上限。<strong>简单：</strong>每轮只能补一张牌。<strong>转移：</strong>防守者可加上同点数的牌，将进攻转移给下一位玩家。<strong>日本：</strong>固定主牌，并有一种特殊花色不能被主牌压住，只能用该花色的更大牌压住。</p>
+        <p>先手可设置：最小主牌、随机玩家或人类玩家。</p>
+
+        <h3>结束</h3>
+        <p>牌组用完后仍有手牌的玩家失败。其他玩家在出完牌后依次退出。</p>
+      </section>
+
+      <section class="card" id="cn-network">
+        <p class="eyebrow">网络</p>
+        <h2>网络游戏</h2>
+        <p class="lead">局域网模式在本地 Wi-Fi 中运行，无需互联网、账号或中央服务器。</p>
+
+        <h3>角色</h3>
+        <p>主机在端口 10000 创建并主持对局。发牌、AI 和操作校验在主机上完成；客户端连接主机并看到自己的状态。</p>
+
+        <h3>配置与加入</h3>
+        <p>主机选择 2–4 名玩家和在线客户端数量，其余位置由 AI 填充。客户端通过扫描子网找到服务器，然后设置昵称。所有人加入后自动开始。</p>
+
+        <h3>网络中的数据</h3>
+        <p>客户端只收到自己的状态：自己的手牌和公开信息，看不到其他手牌。只有玩家的操作会发送到服务器。数据通过短 HTTP 请求交换，约每 0.7 秒一次。</p>
+
+        <h3>断线</h3>
+        <p>如果玩家断线，对局暂停。主机选择“等待”或“结束游戏”。如果服务器丢失，客户端的对局结束。</p>
+
+        <h3>保存与隐私</h3>
+        <p>网络对局不会保存；本地存档仍保留在设备上。昵称和对局状态仅对同一局域网内的参与者可见。流量未加密——请使用可信网络。开发者不会收到数据。</p>
+      </section>
+
+      <section class="card" id="cn-packs">
+        <p class="eyebrow">卡组</p>
+        <h2>卡组与导入</h2>
+        <p class="lead">应用内置 Octopus 卡组。可从 <code>.cardpack</code> 文件或链接添加其他卡组。</p>
+        <p>在“游戏设置 → 卡组设置”中打开收藏。安装前会显示名称、作者、许可证和预览（牌背）。安装后可为对局选择卡组；内置卡组不可删除，已安装的可以删除。</p>
+        <p>卡组仅保存在本地，不会上传。若卡组许可证未知，应用显示“Unknown”；分发前请核实图片权利。</p>
+      </section>
+    </article>
+
+    <!-- ================= SPANISH ================= -->
+    <article class="lang-content" data-lang="es" id="es" hidden
+      data-title="Durak — Política de privacidad"
+      data-meta="Política de privacidad de Durak: datos locales, modo LAN, barajas .cardpack y reglas del juego.">
+      <nav class="toc" aria-label="Contenido">
+        <a href="#es-privacy">Privacidad</a>
+        <a href="#es-rules">Reglas</a>
+        <a href="#es-network">Juego en red</a>
+        <a href="#es-packs">Barajas</a>
+      </nav>
+
+      <section class="card" id="es-privacy">
+        <p class="eyebrow">Durak</p>
+        <h2>Política de privacidad</h2>
+        <p class="updated">Última actualización: 4 de diciembre de 2026</p>
+        <p class="lead">Durak es un juego de cartas para Android. No requiere cuenta y no contiene anuncios ni analíticas. Por defecto, todos los datos del juego permanecen en tu dispositivo.</p>
+        <p>Esta página explica qué se procesa, cómo funcionan el modo LAN y las barajas, y cómo borrar los datos guardados.</p>
+
+        <h3>1. Datos que recopilamos</h3>
+        <p>La aplicación no recopila datos personales, contactos, ubicación, identificadores publicitarios ni estadísticas de uso. No hay registro ni servidores del desarrollador que reciban datos del juego.</p>
+
+        <h3>2. Datos guardados en el dispositivo</h3>
+        <p>El almacenamiento local guarda los ajustes (idioma, sonido, frases, número de jugadores, reglas, diseño de cartas), la partida guardada, las estadísticas y la baraja seleccionada. Los archivos <code>.cardpack</code> instalados se guardan en el directorio privado de la aplicación.</p>
+        <p>Puedes borrarlos desde los ajustes de Android borrando los datos de la aplicación o desinstalándola.</p>
+
+        <h3>3. Permisos</h3>
+        <p>El permiso INTERNET se usa para la red local (el host abre el puerto TCP 10000 y los clientes escanean su subred) y para descargar barajas desde enlaces HTTPS. La importación de archivos usa el selector del sistema (Storage Access Framework), sin acceso amplio al almacenamiento. La aplicación no solicita ubicación, cámara, micrófono ni contactos.</p>
+
+        <h3>4. Barajas .cardpack</h3>
+        <p>Una baraja puede importarse desde un archivo o un enlace. El archivo se valida antes de la instalación y se muestran el nombre, autor, licencia y una vista previa para confirmar. La baraja se instala en el almacenamiento privado; el desarrollador no recibe el archivo ni datos de la instalación.</p>
+        <p>La baraja integrada Octopus no se puede eliminar. Las barajas instaladas sí pueden borrarse desde la colección. Eres responsable de los derechos de imagen y las licencias de las barajas importadas.</p>
+
+        <h3>5. Juego en red</h3>
+        <p>En el modo LAN, los dispositivos intercambian datos directamente en la misma red local. No hay servidor central ni nube. Se transmiten el alias del jugador, una proyección redactada del estado (mano propia y datos públicos; las manos ajenas quedan ocultas) y las acciones del juego.</p>
+        <p>El tráfico usa HTTP sin cifrar, así que utiliza una red Wi-Fi de confianza. El desarrollador no recibe estos datos.</p>
+
+        <h3>6. Terceros</h3>
+        <p>La aplicación no vende ni comparte datos con terceros y no usa SDK de publicidad o analítica. El servidor HTTP local usa la biblioteca de código abierto NanoHTTPD; el renderizado SVG usa AndroidSVG.</p>
+
+        <h3>7. Seguridad</h3>
+        <p>Los datos locales están protegidos por los mecanismos de Android. Los datos de red solo existen durante la sesión. Los archivos de barajas se comprueban en rutas seguras, tamaños y tipos permitidos.</p>
+
+        <h3>8. Menores</h3>
+        <p>La aplicación no está dirigida a menores y no recopila sus datos de forma deliberada.</p>
+
+        <h3>9. Cambios y contacto</h3>
+        <p>Esta política puede actualizarse cuando cambien las funciones de la aplicación. La versión vigente se publica en esta dirección; la fecha de actualización aparece al inicio de esta sección.</p>
+        <p class="contact"><a href="mailto:sinyawskiy@gmail.com">sinyawskiy@gmail.com</a></p>
+      </section>
+
+      <section class="card" id="es-rules">
+        <p class="eyebrow">Reglas</p>
+        <h2>Cómo jugar al Durak</h2>
+        <p class="lead">El objetivo es deshacerse de todas las cartas. El último jugador con cartas se convierte en el durak.</p>
+
+        <h3>Baraja y reparto</h3>
+        <p>De dos a cuatro jugadores usan una baraja de 36 cartas (6–A) o de 52 (2–A). Cada jugador recibe 6 cartas (configurable 4–8). La carta inferior fija el palo de triunfo; en la variante japonesa el triunfo se fija de antemano.</p>
+
+        <h3>Ataque y defensa</h3>
+        <p>El atacante juega una carta. El defensor la cubre con una carta mayor del mismo palo o con un triunfo. Los demás pueden añadir cartas de un rango ya presente en la mesa. El número de cartas por baza está limitado por el límite de añadidos.</p>
+        <p>Si el defensor no puede o no quiere cubrir, se lleva todas las cartas de la mesa. Las cartas cubiertas van al descarte. Después de la baza, los jugadores reponen su mano desde la baraja.</p>
+
+        <h3>Variantes</h3>
+        <p><strong>Robo:</strong> los demás añaden cartas hasta el límite. <strong>Simple:</strong> solo se puede añadir una carta por baza. <strong>Traslado:</strong> el defensor puede trasladar el ataque añadiendo una carta del mismo rango al siguiente jugador. <strong>Japonés:</strong> triunfo fijo y un palo especial que no puede cubrirse con triunfo, solo con una carta mayor de ese palo.</p>
+        <p>El primer turno es configurable: triunfo más bajo, jugador aleatorio o el jugador humano.</p>
+
+        <h3>Fin de la partida</h3>
+        <p>Cuando la baraja se agota y un jugador sigue teniendo cartas, ese jugador pierde. Los demás salen a medida que se quedan sin cartas.</p>
+      </section>
+
+      <section class="card" id="es-network">
+        <p class="eyebrow">Red</p>
+        <h2>Juego en red</h2>
+        <p class="lead">El modo LAN funciona en una red Wi-Fi local sin internet, cuentas ni servidor central.</p>
+
+        <h3>Roles</h3>
+        <p>El host crea la partida en el puerto 10000 y la dirige. El reparto, la IA y la validación de acciones ocurren en el host; los clientes se conectan y ven su propio estado.</p>
+
+        <h3>Configuración y conexión</h3>
+        <p>El host elige 2–4 jugadores y el número de clientes; la IA ocupa los puestos restantes. Los clientes encuentran el servidor escaneando la subred y luego introducen un alias. La partida empieza automáticamente cuando todos se conectan.</p>
+
+        <h3>Datos en la red</h3>
+        <p>El cliente recibe solo su estado: su mano y los datos públicos, nunca las manos ajenas. Solo se envían al servidor las acciones del jugador. Los datos se intercambian con peticiones HTTP breves cada 0,7 segundos aproximadamente.</p>
+
+        <h3>Desconexiones</h3>
+        <p>Si un jugador se desconecta, la partida se pausa. El host elige «Esperar» o «Terminar». Si se pierde el servidor, la partida del cliente termina.</p>
+
+        <h3>Guardado y privacidad</h3>
+        <p>Las partidas en red no se guardan; los guardados locales permanecen en el dispositivo. Los alias y el estado solo son visibles para los participantes de la sesión en la red local. El tráfico no está cifrado: usa una red de confianza. El desarrollador no recibe datos.</p>
+      </section>
+
+      <section class="card" id="es-packs">
+        <p class="eyebrow">Barajas</p>
+        <h2>Barajas e importación</h2>
+        <p class="lead">La baraja integrada Octopus viene con la aplicación. Se pueden añadir otras barajas desde un archivo <code>.cardpack</code> o un enlace.</p>
+        <p>La colección se abre desde «Ajustes de juego → Ajustes de baraja». Antes de instalar se muestran el nombre, autor, licencia y una vista previa (el dorso). Después, la baraja puede seleccionarse para jugar; la integrada no se puede eliminar, las instaladas sí.</p>
+        <p>Las barajas se guardan localmente y nunca se suben. Si la licencia de una baraja es desconocida, la aplicación muestra «Unknown»; verifica los derechos de imagen antes de distribuirla.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span id="footer-copy">© 2026 Дурак</span>
+      <span class="spacer"></span>
+      <a href="mailto:sinyawskiy@gmail.com">sinyawskiy@gmail.com</a>
+      <button class="top-link" type="button" id="to-top">Наверх</button>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var LANGS = ["ru", "en", "cn", "es"];
+      var HTML_LANG = { ru: "ru", en: "en", cn: "zh-CN", es: "es" };
+      var LANG_KEY = "durak.lang";
+      var sections = Array.prototype.slice.call(document.querySelectorAll(".lang-content"));
+      var buttons = Array.prototype.slice.call(document.querySelectorAll(".lang-btn"));
+      var brandName = document.getElementById("brand-name");
+      var footerCopy = document.getElementById("footer-copy");
+      var skipLink = document.getElementById("skip-link");
+      var topButton = document.getElementById("to-top");
+      var heroTagline = document.getElementById("hero-tagline");
+
+      var BRAND = { ru: "Дурак", en: "Durak", cn: "杜拉克", es: "Durak" };
+      var FOOTER_COPY = {
+        ru: "© 2026 Дурак", en: "© 2026 Durak", cn: "© 2026 杜拉克", es: "© 2026 Durak"
+      };
+      var SKIP = {
+        ru: "К содержанию", en: "Skip to content", cn: "跳到正文", es: "Ir al contenido"
+      };
+      var TOP = {
+        ru: "Наверх", en: "Back to top", cn: "返回顶部", es: "Volver arriba"
+      };
+      var TAGLINE = {
+        ru: "Политика конфиденциальности, правила и сетевой режим.",
+        en: "Privacy policy, rules, and network play.",
+        cn: "隐私政策、规则与网络游戏。",
+        es: "Política de privacidad, reglas y juego en red."
+      };
+
+      function normalize(value) {
+        if (!value) return null;
+        var v = String(value).toLowerCase();
+        if (v.indexOf("ru") === 0) return "ru";
+        if (v.indexOf("en") === 0) return "en";
+        if (v.indexOf("es") === 0) return "es";
+        if (v.indexOf("zh") === 0 || v.indexOf("cn") === 0) return "cn";
+        return null;
+      }
+
+      function fromUrl() {
+        return normalize(new URLSearchParams(window.location.search).get("lang"));
+      }
+
+      function fromStorage() {
+        try { return normalize(window.localStorage.getItem(LANG_KEY)); }
+        catch (error) { return null; }
+      }
+
+      function fromBrowser() {
+        var list = navigator.languages && navigator.languages.length
+          ? navigator.languages
+          : [navigator.language || ""];
+        for (var i = 0; i < list.length; i += 1) {
+          var match = normalize(list[i]);
+          if (match) return match;
+        }
+        return null;
+      }
+
+      function activeSection(lang) {
+        for (var i = 0; i < sections.length; i += 1) {
+          if (sections[i].getAttribute("data-lang") === lang) return sections[i];
+        }
+        return null;
+      }
+
+      function apply(lang, updateUrl) {
+        if (LANGS.indexOf(lang) === -1) lang = "ru";
+        document.documentElement.lang = HTML_LANG[lang];
+
+        sections.forEach(function (section) {
+          section.hidden = section.getAttribute("data-lang") !== lang;
+        });
+        buttons.forEach(function (button) {
+          button.setAttribute("aria-pressed", button.getAttribute("data-lang") === lang ? "true" : "false");
+        });
+
+        var section = activeSection(lang);
+        if (section) {
+          if (section.getAttribute("data-title")) document.title = section.getAttribute("data-title");
+          var meta = document.querySelector('meta[name="description"]');
+          if (meta && section.getAttribute("data-meta")) meta.setAttribute("content", section.getAttribute("data-meta"));
+        }
+
+        if (brandName) brandName.innerHTML = BRAND[lang];
+        if (footerCopy) footerCopy.textContent = FOOTER_COPY[lang];
+        if (skipLink) skipLink.textContent = SKIP[lang];
+        if (topButton) topButton.textContent = TOP[lang];
+        if (heroTagline) heroTagline.textContent = TAGLINE[lang];
+
+        try { window.localStorage.setItem(LANG_KEY, lang); } catch (error) { /* private mode */ }
+
+        if (updateUrl !== false) {
+          var url = new URL(window.location.href);
+          url.searchParams.set("lang", lang);
+          if (window.location.hash && window.location.hash.indexOf("#" + lang + "-") !== 0) {
+            url.hash = "";
+          }
+          window.history.replaceState(null, "", url.toString());
+        }
+      }
+
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          apply(button.getAttribute("data-lang"), true);
+        });
+      });
+
+      var initial = fromUrl() || fromStorage() || fromBrowser() || "ru";
+      apply(initial, fromUrl() !== null);
+
+      if (window.location.hash) {
+        var target = document.querySelector(window.location.hash);
+        if (target) {
+          window.setTimeout(function () {
+            target.scrollIntoView({ behavior: "auto", block: "start" });
+          }, 0);
+        }
+      }
+
+      if (topButton) {
+        topButton.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
